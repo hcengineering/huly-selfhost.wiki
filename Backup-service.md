@@ -63,7 +63,7 @@ spec:
 ```
 And configuration variables:
 
-STORAGE=s3|https://my.s3-storage.com?accessKey=mykey&secretKey=myValue
-WORKSPACE_STORAGE=minio|minio?accessKey=minioadmin&secretKey=minioadmin
+* STORAGE=`s3|https://my.s3-storage.com?accessKey=mykey&secretKey=myValue`
+* WORKSPACE_STORAGE=`minio|minio?accessKey=minioadmin&secretKey=minioadmin`
 
 They need to be adjusted for every individual setup.
