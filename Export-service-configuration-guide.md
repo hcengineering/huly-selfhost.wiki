@@ -28,11 +28,7 @@ spec:
       priorityClassName: service-priority
       containers:
         - name: app
-          image: hardcoreeng/export:s0.7.193
-          command: ['node', '--max-old-space-size=8000', 'bundle.js']
-          resources:
-            limits:
-              memory: '8096M'
+          image: hardcoreeng/export:$version
           ports:
             - containerPort: 8095
           imagePullPolicy: Always
@@ -54,4 +50,4 @@ spec:
 
 ```
 
-$secret and $STORAGE_CONFIG need to be configured a right way
+$version, $secret and $STORAGE_CONFIG need to be configured a right way
